@@ -1,0 +1,6 @@
+{
+  "name": "REHAN MART",
+  "description": "REHAN MART - A premium Material 3 e-commerce application with a full customer shopping experience and a robust secure admin panel for product inventory and order management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
